@@ -1,0 +1,75 @@
+/* selector(etiqueta,class,id) {
+ propiedad: valor;
+} */
+ /* font-family:Nunito Sans */
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Roboto&display=swap');
+/* font-family: "Nunito Sans", sans-serif; */
+body{
+   background-color: #FDF0D5;
+   font-family: "Nunito Sans", sans-serif;
+}
+
+ h1{
+    color: #0D1B2A;
+    font-size: 2.5rem;
+    
+ } 
+ p{
+    color:#0D1B2A;
+    font-size: 1.25rem;
+ }
+ .cafes {
+    color: #1B263B;
+    font-size: 1.25rem;
+    font-weight: 400;
+ }
+ h2, h3{
+   font-size: 1.5rem;
+   color: #14213D;
+ }
+
+ .img-principal{
+   width: 125vh;
+   height: auto;
+   }
+ 
+ /* header */
+ .logo{
+   width: 15vh;
+   height: 10vh;
+ }
+
+ header nav ul li {
+   list-style: none;
+ }
+ .nav-link{
+   text-decoration: none;
+   color:black;
+ }
+
+ /* footer */
+ .footer-nav{
+   list-style: none;
+ }
+.RRSS-img{
+   height: 5vh;
+   width: auto;
+}
+/* MENU */
+.logo-menu{
+   width: 150vh;
+   height: auto;
+}
+.coffee-img{
+   width: 100vh;
+   height: auto;
+}
+.comida-img{
+   width: 100vh;
+   height: auto;
+}
+/* SERVICIOS */
+.servicios-img{
+   width: 100vh;
+   height: auto;
+}
